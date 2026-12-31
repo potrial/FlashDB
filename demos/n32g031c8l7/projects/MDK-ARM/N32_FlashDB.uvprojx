@@ -338,7 +338,7 @@
               <MiscControls></MiscControls>
               <Define>N32G031, USE_STDPERIPH_DRIVER</Define>
               <Undefine></Undefine>
-              <IncludePath>..\..\firmware\CMSIS\core;..\..\firmware\CMSIS\device;..\..\firmware\n32g031_std_periph_driver\inc;..\..\middlewares;..\..\src\bsp;..\..\src\user</IncludePath>
+              <IncludePath>..\..\firmware\CMSIS\core;..\..\firmware\CMSIS\device;..\..\firmware\n32g031_std_periph_driver\inc;..\..\middlewares;..\..\src\bsp;..\..\src\user;..\..\middlewares\N32_FlashDB;..\..\..\..\inc;..\..\..\..\port\fal\inc</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -645,6 +645,46 @@
               <FileName>usmart_str.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\..\middlewares\USMART\usmart_str.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>middlewares/N32_FlashDB</GroupName>
+          <Files>
+            <File>
+              <FileName>n32_ee.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\middlewares\N32_FlashDB\n32_ee.c</FilePath>
+            </File>
+            <File>
+              <FileName>fdb.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\src\fdb.c</FilePath>
+            </File>
+            <File>
+              <FileName>fdb_kvdb.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\src\fdb_kvdb.c</FilePath>
+            </File>
+            <File>
+              <FileName>fdb_utils.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\src\fdb_utils.c</FilePath>
+            </File>
+            <File>
+              <FileName>fal.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\port\fal\src\fal.c</FilePath>
+            </File>
+            <File>
+              <FileName>fal_flash.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\port\fal\src\fal_flash.c</FilePath>
+            </File>
+            <File>
+              <FileName>fal_partition.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\port\fal\src\fal_partition.c</FilePath>
             </File>
           </Files>
         </Group>

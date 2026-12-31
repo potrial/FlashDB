@@ -52,7 +52,7 @@ int main(void)
 {
     board_init();
 
-    log_debug("\n\n----------------- N32 ST EE V1.0.0 -----------------\n\n");
+    log_debug("\n\n----------------- N32 FlashDB EE V1.0.0 -----------------\n\n");
 
     while (1) {
         delay_ms(100);

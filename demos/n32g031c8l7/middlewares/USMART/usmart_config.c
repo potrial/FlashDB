@@ -7,6 +7,7 @@
  * 这下面要包含所用到的函数所申明的头文件(用户自己添加)
  */
 
+#include "N32_FlashDB/n32_ee.h"
 #include "usmart_test.h"
 
 /* 函数名列表初始化(用户自己添加)
@@ -22,6 +23,10 @@ struct _m_usmart_nametab usmart_nametab[] = {
 
     {(void *)led_set, "void led_set(uint8_t sta)"},
     {(void *)test_fun, "void test_fun(void(*ledset)(uint8_t), uint8_t sta)"},
+
+    {(void *)n32_ee_init, "uint32_t n32_ee_init(void)"},
+    {(void *)write_ee8, "uint32_t write_ee8(uint32_t address, uint32_t value)"},
+    {(void *)read_ee8, "uint32_t read_ee8(uint32_t address)"},
 
     {(void *)SystemNVICReset, "void SystemNVICReset(void)"},
 };
